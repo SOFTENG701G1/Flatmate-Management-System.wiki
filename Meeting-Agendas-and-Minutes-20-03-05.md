@@ -1,7 +1,7 @@
 ## Agenda
 
 * Discuss and make final decision on project idea
- * Weigh up contributing factors for each project
+  * Weigh up contributing factors for each project
   * Ease of getting started
   * Amount of research that is required
   * Technology required
