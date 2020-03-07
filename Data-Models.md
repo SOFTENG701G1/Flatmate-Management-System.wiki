@@ -1,7 +1,6 @@
 [Meeting Team Hong 2020 03 06]
 
-## Data Models
-### Entities
+## Entities
 * User
 * Flat
 * Payment
@@ -9,10 +8,10 @@
   * Variable
 * User_Schedule
 
-### Diagram
+## Diagram
 ![](https://user-images.githubusercontent.com/42757966/76045839-1a233d80-5fc3-11ea-9872-1f2f662d5b4d.jpg)
 
-### Description
+## Description
 
 
 The user entity represents a singular flat tenant, with the primary key being the username the user registers with.  
