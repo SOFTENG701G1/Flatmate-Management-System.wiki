@@ -1,6 +1,6 @@
 ## Agenda
-
-
+* Discuss lofi models
+* Split into groups and allocate work
 
 ## Attendance
 Not present:
@@ -10,7 +10,7 @@ Not present:
 * Ken 
 
 ## Minutes
-* Discussion of lo-fi models led by Nathan.
+* Discussion of lo-fi models
   * Navigation panel - on the side, click on users to show details and edit your own as a popup.
   * Payments page - large box where you can enter details for new payment and type (e.g. ongoing) - what the payment is for, recurring rate, cost, when it starts and ends. If not a fixed payment, have to enter a new amount each week. Scrollable panel of all current payments. Select payment to view more details. Can click to say you have paid a bill and the page shows who has paid.
   * Dashboard - tick boxes with chores for the day and panel of upcoming payments 
@@ -45,4 +45,4 @@ Not present:
 * Next meeting
   * Have teamwork finished by Wednesday
   * Allocating features to teams 
-  *
+ 
