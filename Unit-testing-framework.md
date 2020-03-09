@@ -1,5 +1,5 @@
 # Selecting Unit Testing Framework
-Because we are using C# for our back-end, we have three main options for unit testing frameworks, XUnit, MSTest/Visual Studio unit testing and Nunit
+Because we are using C# for our back-end, we have three main options for unit testing frameworks, XUnit, MSTest/Visual Studio unit testing and Nunit. 
 
 ## MSTest/Visual Studio
 This is the unit testing framework that comes with Visual Studio. It is easy to setup and get started. But the issue with this that it can slow and sluggish. Also, because it's built into Visual Studio by Microsoft, it might be difficult to use it with other third part IDEs such as C# Rider.
@@ -12,3 +12,5 @@ This tool is similar to NUnit. Many use this because the terminology a lot more 
 
 ## Our decision
 We decided to go NUnit because time was an issue. We won't have to spend much time learning it as it is similar to JUnit and there is a lot of documentation on it.
+
+Reference: https://stackify.com/unit-test-frameworks-csharp/
