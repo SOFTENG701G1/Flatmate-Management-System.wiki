@@ -36,7 +36,7 @@ Not present:
   * Team 1: Jed, Mitchell, Gargi, Jainal, Lucas - User accounts
   * Team 2: Maddie, James, Raghav, Lola, Dhruv - Unit tests & issues template
   * Team 3: Nathan, Yathu, Yifei, WilbertGui, Joshua, Vaibhav - Outline of the screen with navigation panel and component for the main panel
-  * Team 4: Hong, Bryan, Richard, Wendy, Ken - Database entity class set up
+  * Team 4: Hong, Bryan, Richard, Wendy, Jun Han, Ken - Database entity class set up
 * Distributing initial work then distributing features later
 * Make sure everyone reads workflow on assignment 1 handout
 * Knowledge pass-on
