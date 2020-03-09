@@ -6,7 +6,7 @@
 ## Attendance
 Not present:
 * Lucas
-* Druv
+* Dhruv
 * Vaibhav
 * Ken 
 
