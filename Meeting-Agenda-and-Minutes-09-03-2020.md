@@ -1,5 +1,6 @@
 ## Agenda
 * Discuss lofi models
+* Discuss data models
 * Split into groups and allocate work
 
 ## Attendance
