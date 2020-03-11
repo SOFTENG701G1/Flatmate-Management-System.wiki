@@ -5,7 +5,9 @@
 
 ## Attendance
 Not present:
-* 
+* Jed
+* Lucas
+* Hong
 
 ## Minutes
 * Clarifying processes
