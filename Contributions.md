@@ -1,6 +1,15 @@
-This page includes a table of all contributions. Please keep in order! Newest first.
+This page includes a table of all contributions, organised by person. **Each contributor should have one section, with a list of their contributions**
 
-Format: (bullet point) [date in yyyy-mm-dd format] **[full name(s)]** [brief description of work]
+Format: 
+
+***
+**Some Contributor**
+- Contribution
+- Contribution
+***
+
+
+
 
 * 2020-03-11 **Mitchell Faulconbridge, Jed Robertson** built login and authorisation system
 * 2020-03-07 **Gargi Bansal, Nathan Mills, Wendy Yao** created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
