@@ -5,13 +5,55 @@ Format:
 ***
 **Some Contributor**
 - Contribution
-- Contribution
+- Contribution, something else
 ***
 
+***
+**Mitchell Faulconbridge**
 
+- built login and authorisation system
+***
 
+***
+**Jed Robertson**
 
-* 2020-03-11 **Mitchell Faulconbridge, Jed Robertson** built login and authorisation system
-* 2020-03-07 **Gargi Bansal, Nathan Mills, Wendy Yao** created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
-* 2020-03-06 **Bryan Ang, Hong Shi, Richard Ng, Wendy Yao** created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
-* 2020-03-05 **Jed Robertson** set up Github, C# project skeleton and React project skeleton and SQLite integration
+- set up Github, C# project skeleton and React project skeleton and SQLite integration
+- built login and authorisation system
+***
+
+***
+**Wendy Yao**
+
+- created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
+- created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
+***
+
+***
+**Nathan Mills**
+
+- created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
+***
+
+***
+**Gargi Bansal**
+
+- created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
+***
+
+***
+**Hong Shi**
+
+- created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
+***
+
+***
+**Bryan Ang**
+
+- created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
+***
+
+***
+**Richard Ng**
+
+- created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
+***
