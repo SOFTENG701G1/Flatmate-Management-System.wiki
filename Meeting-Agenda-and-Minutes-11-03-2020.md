@@ -29,7 +29,6 @@ Not present:
   * Team Nathan: members page 
 * Contributions page
   * Reformat so that an individual's contributions are all in one place
-  * 
 * Break into groups and discuss 
 
 
