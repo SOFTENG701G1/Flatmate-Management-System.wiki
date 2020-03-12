@@ -35,6 +35,8 @@ Represents all the payments a user can make towards the flat.
 
 For one-off payments, StartDate serves as the due date and there is no EndDate.
 
+*Update 12/03/2020* - Payments also has a Description Field
+
 ## User_Schedule
 Represents time away from the flat or chores (to be added in the future).
 
