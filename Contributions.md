@@ -57,3 +57,10 @@ Format:
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 ***
+
+***
+**Gargi Bansal**
+
+- created lo-fi prototypes (see [Low-fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
+- created hi-fi designs (see [High Fidelity Designs](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/High-Fidelity-Design))
+***
