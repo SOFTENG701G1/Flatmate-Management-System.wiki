@@ -35,12 +35,6 @@ Format:
 ***
 
 ***
-**Gargi Bansal**
-
-- created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
-***
-
-***
 **Hong Shi**
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
