@@ -61,7 +61,7 @@ Format:
 ***
 **Madeleine Beagley**
 
-- Generated chore list sub-component of dashboard (issue 41)
+- Generated chore list sub-component of dashboard populated with dummy data (issue 41)
 ***
 
 ***
