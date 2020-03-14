@@ -20,12 +20,12 @@ Here's a simple example of that:
 2. Get the username claim
 3. Get the corresponding user from the database (note: You'll need a DB context object)
 
-`        [HttpGet("whoami")]
-        [Authorize]
-        public ActionResult<string> WhoAmI()
-        {
-            var identity = HttpContext.User.Identity as ClaimsIdentity;
-            var username = identity.FindFirst(ClaimTypes.Name).Value;
-            var user = context.User.First(user => user.UserName == username);
-            return user.Email;
-        }`
+      ` [HttpGet("whoami")]`
+        `[Authorize]`
+        `public ActionResult<string> WhoAmI()`
+        `{`
+            `var identity = HttpContext.User.Identity as ClaimsIdentity;`
+            `var username = identity.FindFirst(ClaimTypes.Name).Value;`
+            `var user = context.User.First(user => user.UserName == username);`
+            `return user.Email;`
+        `}`
