@@ -4,14 +4,10 @@
 * User
 * Flat
 * Payment
-  * Fixed
-  * Variable
 * User_Schedule
 
 # Diagram
-![](https://user-images.githubusercontent.com/42757966/76045839-1a233d80-5fc3-11ea-9872-1f2f662d5b4d.jpg)
-
-NB - The underlining means primary/composite keys
+![image](https://user-images.githubusercontent.com/37763078/76673029-67785e00-6606-11ea-8431-2930f8d1104d.png)
 
 # Description
 ## Flat
@@ -27,7 +23,7 @@ Primary key: username the user registers with
 ## Payment
 Represents all the payments a user can make towards the flat.
 * PaymentType: an enum of the various options a payment can be made towards
-* Recurring: an enum of frequency of payments
+* Recurring: an enum of the frequency of payments
 
   [Only needed for recurring payments]
   * Fixed: if true, the cost is the same for every recurring payment. Otherwise, variable
@@ -35,7 +31,7 @@ Represents all the payments a user can make towards the flat.
 
 For one-off payments, StartDate serves as the due date and there is no EndDate.
 
-*Update 12/03/2020* - Payments also has a Description Field
+Description: should describe the payment to differentiate two of the same payment types if needed 
 
 ## User_Schedule
 Represents time away from the flat or chores (to be added in the future).
