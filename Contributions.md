@@ -57,4 +57,11 @@ Format:
 
 - created lo-fi prototypes (see [Low-fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 - created hi-fi designs (see [High Fidelity Designs](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/High-Fidelity-Design))
+
+***
+**Madeleine Beagley**
+
+- Generated chore list sub-component of dashboard (issue 41)
+***
+
 ***
