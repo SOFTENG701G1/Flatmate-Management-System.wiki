@@ -7,7 +7,7 @@
 * User_Schedule
 
 # Diagram
-![image](https://user-images.githubusercontent.com/37763078/76673029-67785e00-6606-11ea-8431-2930f8d1104d.png)
+![image](https://user-images.githubusercontent.com/37763078/76673293-9bed1980-6608-11ea-9902-680903d574db.png)
 
 # Description
 ## Flat
