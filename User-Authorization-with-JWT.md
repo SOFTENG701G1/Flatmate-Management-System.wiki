@@ -10,3 +10,23 @@ On subsequent requests that require authorization, this token needs to be passed
 Authorization: "Bearer <jwt-token-here>"
 }
 `
+
+## Get a logged in User on the backend
+If you're writing a backend controller, you may want to get a User object for the current User making that request.
+
+Here's a simple example of that:
+
+1. Extract the claims from the HttpContext (note: Make sure the controller is a subclass of Controller)
+2. Get the username claim
+3. Get the corresponding user from the database (note: You'll need a DB context object)
+
+`        [HttpGet("whoami")]
+        [Authorize]
+        public ActionResult<string> WhoAmI()
+        {
+            var identity = HttpContext.User.Identity as ClaimsIdentity;
+            var username = identity.FindFirst(ClaimTypes.Name).Value;
+            var user = context.User.First(user => user.UserName == username);
+
+            return user.Email;
+        }`
