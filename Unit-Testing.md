@@ -17,3 +17,6 @@ Reference: https://stackify.com/unit-test-frameworks-csharp/
 
 # Creating Unit Tests
 Source: http://www.alteridem.net/2016/10/03/nunit-unit-tests/
+
+## Additional Notes
+ServiceDependencyResolver.cs dependency injector has been created and can be used to resolve the dependencies required by the controller classes
