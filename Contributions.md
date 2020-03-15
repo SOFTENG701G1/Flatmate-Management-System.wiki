@@ -19,6 +19,7 @@ Format:
 
 - set up Github, C# project skeleton and React project skeleton and SQLite integration
 - built login and authorisation system
+- built login page, and frontend JWT storage (for storing authentication information)
 ***
 
 ***
