@@ -1,19 +1,19 @@
-An mapper was needed to prevent cyclic references when having certain api calls (getAll).  
-AutoMapper was chosen, as it is one of the most popular mapping applications in C#, and saves time when mapping to dissimilar types. 
+A mapper was needed to prevent cyclic references when having certain API calls (getAll).  
+AutoMapper was chosen as it is one of the most popular mapping applications in C#, and saves time when mapping to dissimilar types. 
 
-Benefits:
+### Benefits:
 
 * Reduces duplicate code
 * Saves time writing boilerplate mapping classes
 * Easy to use
 
-Implementation:
+### Implementation:
 
 * Add AutoMapper reference in StartUp.cs
 
 ![image](https://user-images.githubusercontent.com/42757966/76712965-23aa6380-6782-11ea-815e-ee14e084fc26.png)
 
-* Create Mappings in a mapping class, mapping from model to DTO and DTO to model.
+* Create mappings in a mapping class, mapping from model to DTO and DTO to model.
 
 ![image](https://user-images.githubusercontent.com/42757966/76712977-3b81e780-6782-11ea-9837-a73dc7d914b6.png)
 
