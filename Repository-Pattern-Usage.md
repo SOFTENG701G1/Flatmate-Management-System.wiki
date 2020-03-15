@@ -21,7 +21,8 @@ We have a abstract class called EfRepository that contains all base logic for ac
 
 ![image](https://user-images.githubusercontent.com/42757966/76711363-446bbc80-6774-11ea-8d63-70bdf809a347.png)
 
-A abstract BaseController is created so that future controllers will not have to have instantiate the repositories.
+A abstract BaseController is created so that future controllers will not have to have instantiate the repositories. It will also provide base CRUD operations to every entity that has a relevant controller
+![image](https://user-images.githubusercontent.com/42757966/76711489-69acfa80-6775-11ea-952e-480e5744be9a.png)
 
 Repositories are injected inside the specific entity controller, which make the calls to the database. This is to avoid the controller having data access logic. 
 
