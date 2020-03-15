@@ -33,3 +33,5 @@ Here's a simple example of that:
 
             return user.Email;
         }```
+
+Notes: You need the [Authorize] tag before the method which tells .NET Core that requests have to have an approriate Authorization: header with a valid JWT token. 
