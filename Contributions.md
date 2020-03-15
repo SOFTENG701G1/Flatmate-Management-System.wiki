@@ -39,18 +39,29 @@ Format:
 **Hong Shi**
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
+- Worked on AutoMapper
+- Worked on Payments api
+- 
 ***
 
 ***
 **Bryan Ang**
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
+- Worked on AutoMapper
+- Worked on Payments api
+- Set up base data model for connection to database
+
 ***
 
 ***
 **Richard Ng**
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
+- Set up base repository pattern for apis
+- Worked on Payments api 
+- Worked on AutoMapper
+
 ***
 
 ***
