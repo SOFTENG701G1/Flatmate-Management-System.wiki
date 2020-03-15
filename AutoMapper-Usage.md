@@ -1,4 +1,4 @@
-An mapper was needed to prevent cyclic references when having certain api calls (getAll)
+An mapper was needed to prevent cyclic references when having certain api calls (getAll).  
 AutoMapper was chosen, as it is one of the most popular mapping applications in C#, and saves time when mapping to dissimilar types. 
 
 Benefits:
