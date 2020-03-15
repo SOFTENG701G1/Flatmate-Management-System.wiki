@@ -25,11 +25,9 @@ Here's a simple example of that:
         [Authorize]
         public ActionResult<string> WhoAmI()
         {
-            FlatManagementContext context = new FlatManagementContext();
-
             var identity = HttpContext.User.Identity as ClaimsIdentity;
             var username = identity.FindFirst(ClaimTypes.Name).Value;
-            var user = context.User.First(user => user.UserName == username);
+            var user = _database.User.First(user => user.UserName == username);
 
             return user.Email;
         }```
