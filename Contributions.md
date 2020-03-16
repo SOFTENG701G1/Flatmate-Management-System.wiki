@@ -1,6 +1,6 @@
 This page includes a table of all contributions, organised by person. **Each contributor should have one section, with a list of their contributions**
 
-Format: 
+### Format: 
 
 ***
 **Some Contributor**
@@ -8,31 +8,22 @@ Format:
 - Contribution, something else
 ***
 
+### Contributors:
 ***
-**Mitchell Faulconbridge**
-
-- built login and authorisation system
-***
-
-***
-**Jed Robertson**
-
-- set up Github, C# project skeleton and React project skeleton and SQLite integration
-- built login and authorisation system
-- built login page, and frontend JWT storage (for storing authentication information)
-***
-
-***
-**Wendy Yao**
+**Bryan Ang**
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
-- created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
+- Worked on AutoMapper
+- Worked on Payments api
+- Set up base data model for connection to database
+
 ***
 
 ***
-**Nathan Mills**
+**Gargi Bansal**
 
-- created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
+- created lo-fi prototypes (see [Low-fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
+- created hi-fi designs (see [High Fidelity Designs](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/High-Fidelity-Design))
 ***
 
 ***
@@ -45,13 +36,29 @@ Format:
 ***
 
 ***
-**Bryan Ang**
+**Jed Robertson**
 
-- created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
-- Worked on AutoMapper
-- Worked on Payments api
-- Set up base data model for connection to database
+- set up Github, C# project skeleton and React project skeleton and SQLite integration
+- built login and authorisation system
+- built login page, and frontend JWT storage (for storing authentication information)
+***
 
+***
+**Madeleine Beagley**
+
+- Generated chore list sub-component of dashboard populated with dummy data (issue 41)
+***
+
+***
+**Mitchell Faulconbridge**
+
+- built login and authorisation system
+***
+
+***
+**Nathan Mills**
+
+- created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 ***
 
 ***
@@ -65,15 +72,8 @@ Format:
 ***
 
 ***
-**Gargi Bansal**
+**Wendy Yao**
 
-- created lo-fi prototypes (see [Low-fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
-- created hi-fi designs (see [High Fidelity Designs](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/High-Fidelity-Design))
-
-***
-**Madeleine Beagley**
-
-- Generated chore list sub-component of dashboard populated with dummy data (issue 41)
-***
-
+- created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
+- created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 ***
