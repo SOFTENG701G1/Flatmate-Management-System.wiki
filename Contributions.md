@@ -81,7 +81,10 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Set up base repository pattern for apis
 - Worked on Payments api 
 - Worked on AutoMapper
-
+- wrote documentation for AutoMapper Usage
+- wrote documentation for License
+- wrote documentation for Repository Pattern Usage
+- wrote documentation for Swagger
 ***
 
 ***
