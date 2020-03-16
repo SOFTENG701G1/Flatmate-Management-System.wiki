@@ -77,3 +77,10 @@ This page includes a table of all contributions, organised by person. **Each con
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 - created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 ***
+
+***
+**Raghav Garg**
+
+- Initial Unit Testing setup
+- Added adding and editing chores functionality on the chores page
+***
