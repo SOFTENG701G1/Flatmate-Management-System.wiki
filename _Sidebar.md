@@ -1,5 +1,6 @@
 * [Home](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki) 
-* [API Documentation]
+* API Documentation
+    * [Swagger](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Swagger)
     * [Payments API](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Payments-API-Doc)
 * [Meeting Minutes](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Meeting Agenda and Minutes 2020 03 05](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-05)
