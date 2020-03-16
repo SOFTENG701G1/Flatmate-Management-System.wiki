@@ -56,7 +56,7 @@ _example request URL_: https://localhost:5001/api/Payments/Flat/1
 ## /api/Payments/Flat/{flatId}
 Method: **POST**
 
-Description: This method is used to get all the Payments that are associated with a user
+Description: This method is used to add a new payment to a flat and add users to that payment
 
 ### Input
 Path Parameters
