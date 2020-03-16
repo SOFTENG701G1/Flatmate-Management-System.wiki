@@ -33,6 +33,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Worked on AutoMapper
 - Worked on Payments api
 - Base Data Model setup
+- Added test data initialisation for database
 - Wrote Documentation for Payments API
 ***
 
