@@ -66,6 +66,8 @@ This page includes a table of all contributions, organised by person (in alphabe
 **Mitchell Faulconbridge**
 
 - built login and authorisation system
+- Linked registration frontend to backend
+- Set up splash screen redirection
 ***
 
 ***
