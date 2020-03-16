@@ -1,3 +1,13 @@
+## Overview
+The app uses JWT tokens to identify logged in users, this works as follows:
+
+1. A user logs in with their username/password via the frontend
+2. The backend generates a "JWT" (JSON Web Token) for the user, this contains "Claims" (e.g. "This token belongs to user x") and is digitally signed by the backend, so it can be validated later.
+3. The frontend stores the JWT.
+4. Whenever the frontend needs to make an authenticated request (e.g. "Get flat payments"), the JWT is included in the `header` field of the request.
+5. The backend can decode the JWT in the requests (automatically done by .NET core). It can validate the JWT is authentic (real and issued by the backend) and then read the claims.
+6. The backend uses the claims encoded in the JWT to find the appropriate user in the database, and serve appropriate content (e.g. the payments for the flat that user belongs to). 
+
 ## Logging in
 To login, a request with a username and password needs to be made to the api/user/login endpoint. On successful login, an object containing a jwt token is returned.
 
