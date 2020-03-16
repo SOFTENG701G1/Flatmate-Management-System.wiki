@@ -5,9 +5,10 @@
 * Flat
 * Payment
 * User_Schedule
+* Chores
 
 # Diagram
-![image](https://user-images.githubusercontent.com/37763078/76673293-9bed1980-6608-11ea-9902-680903d574db.png)
+![image](https://user-images.githubusercontent.com/37763078/76723396-f5da1480-67ab-11ea-8d92-78a1bbf7db2f.png)
 
 # Description
 ## Flat
