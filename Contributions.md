@@ -101,3 +101,10 @@ This page includes a table of all contributions, organised by person (in alphabe
 - created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 - wrote Payment unit tests
 ***
+
+***
+**Lola Garden**
+
+- Set up automation of backend unit tests to be run upon pull requests and pushes
+- Generated the chores table component for the chore page, populated with dummy data
+***
