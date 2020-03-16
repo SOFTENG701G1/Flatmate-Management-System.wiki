@@ -44,6 +44,12 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
+** Jun Han Zhu**
+
+- worked on Payments front-end
+***
+
+***
 **Madeleine Beagley**
 
 - Generated chore list sub-component of dashboard populated with dummy data (issue 41)
