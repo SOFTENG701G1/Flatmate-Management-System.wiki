@@ -44,7 +44,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-** Jun Han Zhu**
+**Jun Han Zhu**
 
 - worked on Payments front-end
 ***
