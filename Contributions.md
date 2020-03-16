@@ -32,7 +32,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 - Worked on AutoMapper
 - Worked on Payments api
-- 
+- Wrote Documentation for Payments API
 ***
 
 ***
