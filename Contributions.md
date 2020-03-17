@@ -85,7 +85,9 @@ This page includes a table of all contributions, organised by person (in alphabe
 **Raghav Garg**
 
 - Initial Unit Testing setup
-- Added adding and editing chores functionality on the chores page
+- Created chores page and added access to it through left menu and URL
+- Added "add Chore" button
+- Added a form that popups from clicking the button, users have to fill it into add a chore. 
 ***
 
 ***
