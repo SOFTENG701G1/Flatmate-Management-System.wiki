@@ -39,5 +39,8 @@ Represents time away from the flat or chores (to be added in the future).
 
 The start and end date are assigned when the user selects the period of time they are away for. 
 
+## Chores
+Represents the chores that each user is assigned too
 
+Has a Due date to see when the chore should be finished by and a Recurring field to see if it repeats
 
