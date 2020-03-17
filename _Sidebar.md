@@ -5,6 +5,14 @@
 * [Testing](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Unit-Testing)
     * [Adding Data to Database](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Creating-Test-Data)
     * [Tests with JWT Auth](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Writing-Tests-that-require-JWT-Authorization)
+* Prototyping
+    * [Lo-Fi](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype)
+    * [Hi-Fi](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/High-Fidelity-Design)
+* Other
+    * [AutoMapper](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/AutoMapper-Usage)
+    * [Repository Pattern](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Repository-Pattern-Usage)
+    * [JWT Authorisation](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/User-Authorization-with-JWT)
+
 * [Meeting Minutes](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Meeting Agenda and Minutes 2020 03 05](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-05)
     * [Meeting Agenda and Minutes 2020 03 09](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-09)
