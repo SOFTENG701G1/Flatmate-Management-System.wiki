@@ -27,7 +27,7 @@ If you're writing a backend controller, you may want to get a User object for th
 Here's a simple example of that:
 
 1. Extract the claims from the HttpContext (note: Make sure the controller is a subclass of Controller)
-2. Get the username claim
+2. Get the user Id claim
 3. Get the corresponding user from the database (note: You'll need a DB context object)
 
 
@@ -36,10 +36,10 @@ Here's a simple example of that:
         public ActionResult<string> WhoAmI()
         {
             var identity = HttpContext.User.Identity as ClaimsIdentity;
-            var username = identity.FindFirst(ClaimTypes.Name).Value;
-            var user = _database.User.First(user => user.UserName == username);
+            var userID = identity.FindFirst(ClaimTypes.NameIdentifier).Value;
+            var user = _database.User.First(user => user.Id == userID);
 
             return user.Email;
         }```
 
-Notes: You need the [Authorize] tag before the method which tells .NET Core that requests have to have an approriate Authorization: header with a valid JWT token. 
+Notes: You need the [Authorize] tag before the method which tells .NET Core that requests have to have an appropriate Authorization: header with a valid JWT token. 
