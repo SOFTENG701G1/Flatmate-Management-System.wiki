@@ -36,7 +36,7 @@ Here's a simple example of that:
         public ActionResult<string> WhoAmI()
         {
             var identity = HttpContext.User.Identity as ClaimsIdentity;
-            var userID = identity.FindFirst(ClaimTypes.NameIdentifier).Value;
+            var userID = Int32.Parse(identity.FindFirst(ClaimTypes.NameIdentifier).Value);
             var user = _database.User.First(user => user.Id == userID);
 
             return user.Email;
