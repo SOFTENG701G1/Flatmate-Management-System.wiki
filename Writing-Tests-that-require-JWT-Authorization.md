@@ -6,14 +6,14 @@ The code would look like the following:
 
 ```
 DefaultHttpContext httpContext = new DefaultHttpContext();
-GenericIdentity MyIdentity = new GenericIdentity("YinWang");
-ClaimsIdentity objClaim = new ClaimsIdentity(new List<Claim> { new Claim(ClaimTypes.Name, "YinWang") });
+GenericIdentity MyIdentity = new GenericIdentity("User");
+ClaimsIdentity objClaim = new ClaimsIdentity(new List<Claim> { new Claim(ClaimTypes.NameIdentifier, "InsertIdHere") });
 
 _flatController = new FlatController(_context);
 _flatController.ControllerContext = new ControllerContext();
 _flatController.ControllerContext.HttpContext = httpContext;
 ```
 
-Where _flatController is our Controller object that we are testing the methods of, and "YinWang" is the username of the user we are pretending to be logged in as.
+Where _flatController is our Controller object that we are testing the methods of, and "InserIdHere" is to be replaced with the ID of the user we are pretending to be logged in as.
 
 **This block needs to be placed in the [Setup] method of your test suite**
