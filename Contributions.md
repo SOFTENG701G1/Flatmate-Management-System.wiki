@@ -24,6 +24,10 @@ This page includes a table of all contributions, organised by person (in alphabe
 
 - created lo-fi prototypes (see [Low-fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 - created hi-fi designs (see [High Fidelity Designs](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/High-Fidelity-Design))
+- worked on the splash screen
+- worked on the home page
+- worked on the registration/create account page
+- worked on the forgot/reset password page
 ***
 
 ***
