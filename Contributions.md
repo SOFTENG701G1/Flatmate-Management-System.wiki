@@ -114,3 +114,9 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Set up automation of backend unit tests to be run upon pull requests and pushes
 - Generated the chores table component for the chore page, populated with dummy data
 ***
+
+***
+**Dhruv Phadnis**
+- Payments on the dashboard
+- First demo
+***
