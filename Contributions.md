@@ -49,7 +49,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 **Jun Han Zhu**
 
 - worked on Payments front-end modal views.
-- worked on git ettiquete documentation.
+- worked on git etiquette documentation.
 ***
 
 ***
