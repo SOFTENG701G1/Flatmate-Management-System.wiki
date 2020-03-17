@@ -5,7 +5,7 @@ Inside the `InitialiseTestDataObject()` method you can instantiate different ent
 Once you instantiate an entity, to store it in the database get the database context and call the following methods:
 
 ```
-_database.Add(_yin);
+_database.Add(<Entity Name>);
 _database.SaveChanges();
 ```
 
@@ -14,18 +14,18 @@ _database.SaveChanges();
 _example to instantiate a user:_
 
 ```
-_yin = new User
+_bryan = new User
             {
-                UserName = "YinWang",
-                FirstName = "Yin",
-                LastName = "Wang",
-                DateOfBirth = new DateTime(1994, 12, 23),
-                PhoneNumber = "0279284492",
-                Email = "YinWang@qq.com",
+                UserName = "BeboBryan",
+                FirstName = "Bryan",
+                LastName = "Ang",
+                DateOfBirth = new DateTime(1984, 02, 09),
+                PhoneNumber = "02243926392",
+                Email = "BryanAng@Gmail.com",
                 MedicalInformation = "N/A",
-                BankAccount = "00-0000-0000000-000"
+                BankAccount = "98-7654-3211234-210"
             };
-_yin.HashedPassword = hasher.HashPassword(_yin, "password");
+_bryan.HashedPassword = hasher.HashPassword(_bryan, "password");
 ```
 
 ### Adding a Payment
