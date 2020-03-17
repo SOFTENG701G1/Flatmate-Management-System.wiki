@@ -34,7 +34,10 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Worked on Payments api
 - Base Data Model setup
 - Added test data initialisation for database
+- Payment API Authentication
 - Wrote Documentation for Payments API
+- Wrote Documentation for Test Data initaliasion
+- Wiki Formatting
 ***
 
 ***
@@ -94,8 +97,9 @@ This page includes a table of all contributions, organised by person (in alphabe
 **Richard Ng**
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
-- Set up base repository pattern for apis
-- Worked on Payments api 
+- Set up base repository pattern for APIs
+- Payment API Authentication
+- Worked on Payments API 
 - Worked on AutoMapper
 - wrote documentation for AutoMapper Usage
 - wrote documentation for License
