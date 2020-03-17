@@ -22,7 +22,7 @@ _bryan = new User
                 DateOfBirth = new DateTime(1984, 02, 09),
                 PhoneNumber = "02243926392",
                 Email = "BryanAng@Gmail.com",
-                MedicalInformation = "N/A",
+                MedicalInformation = "Dementia, Lactose Intolerant",
                 BankAccount = "98-7654-3211234-210"
             };
 _bryan.HashedPassword = hasher.HashPassword(_bryan, "password");
