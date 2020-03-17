@@ -4,16 +4,10 @@
 3. add ` "Bearer <jwt token>" ` to the Authorisation Header field
 4. Send the Payment API request
 
-## /api/Payments/User/{userId}
+## /api/Payments/User/userId
 Method: **GET**
 
-Description: This method is used to get all the Payments that are associated with a user
-
-### Input
-Path Parameters
-| Parameters    |Format        |       
-| ------------- |------------- |
-| UserId        |Integer       |
+Description: This method is used to get all the Payments that are associated with a user that is currently logged in
 
 ### Response
 _example request URL_: https://localhost:5001/api/Payments/User/1
