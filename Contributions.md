@@ -84,10 +84,10 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 **Raghav Garg**
 
-- Initial Unit Testing setup
+- Initial Unit Testing setup and selected the unit testing framework.
 - Created chores page and added access to it through left menu and URL
 - Added "add Chore" button
-- Added a form that popups from clicking the button, users have to fill it into add a chore. 
+- Added a form that popups from clicking the "add chores" button, users have to fill it in to add a chore. 
 ***
 
 ***
