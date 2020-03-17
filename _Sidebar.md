@@ -2,6 +2,9 @@
 * API Documentation
     * [Swagger](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Swagger)
     * [Payments API](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Payments-API-Doc)
+* [Testing](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Unit-Testing)
+    * [Adding Data to Database](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Creating-Test-Data)
+    * [Tests with JWT Auth](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Writing-Tests-that-require-JWT-Authorization)
 * [Meeting Minutes](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Meeting Agenda and Minutes 2020 03 05](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-05)
     * [Meeting Agenda and Minutes 2020 03 09](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-09)
