@@ -1,3 +1,9 @@
+**All Payments API endpoints require authorisation to enable authorisation follow these steps**
+1. Call the user Login endpoint
+2. retrieve the token from the response of the login
+3. add ` "Bearer <jwt token>" ` to the Authorisation Header field
+4. Send the Payment API request
+
 ## /api/Payments/User/{userId}
 Method: **GET**
 
