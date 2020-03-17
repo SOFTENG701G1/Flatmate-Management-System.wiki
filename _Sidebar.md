@@ -9,5 +9,6 @@
     * [Meeting Agenda and Minutes 2020 03 05](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-05)
     * [Meeting Agenda and Minutes 2020 03 09](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-09)
     * [Meeting Agenda and Minutes 2020 03 11](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-11)
+* [Guidelines and Etiquitte](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Contribution-Guidelines-&-Git-Etiquette)
 * [Contributions](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Contributions)
 * [License](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/License)
