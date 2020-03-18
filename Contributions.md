@@ -50,6 +50,8 @@ This page includes a table of all contributions, organised by person (in alphabe
 - set up Github, C# project skeleton and React project skeleton and SQLite integration
 - built login and authorisation system
 - built login page, and frontend JWT storage (for storing authentication information)
+- restyled frontend to comply with the HiFi concepts the group agreed on
+- Lots of PRs!
 ***
 
 ***
