@@ -14,6 +14,6 @@ _flatController.ControllerContext = new ControllerContext();
 _flatController.ControllerContext.HttpContext = httpContext;
 ```
 
-Where _flatController is our Controller object that we are testing the methods of, and "InserIdHere" is to be replaced with the ID of the user we are pretending to be logged in as.
+Where _flatController is our Controller object that we are testing the methods of, and "InserIdHere" is to be replaced with the ID of the user we are pretending to be logged in as. You will need your controller to be a field, in order for the other tests to be able to access it.
 
 **This block needs to be placed in the [Setup] method of your test suite**
