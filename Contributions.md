@@ -92,6 +92,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Added Front end and backend for displaying the create new flat screen
 - Fixed up members tiles and made them display nice
 - Oversaw group working on Flat members page. Solved multiple issues for them.
+- Handled all PRs relating to flat members page, and some for other parts.
 - Added ability to click on a Members Tile to view more details.
 ***
 
