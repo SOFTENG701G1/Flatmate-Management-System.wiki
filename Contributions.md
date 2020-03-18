@@ -148,5 +148,5 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Wrote the code of conduct
 - Wrote the C# contribution guideline
 - Wrote the React.js contribution guideline
-- Wrote the feature for resetting password via unique E-mail link
+- Wrote the feature for resetting password via unique E-mail link (Backend)
 - Set up a SMTP account
