@@ -88,6 +88,11 @@ This page includes a table of all contributions, organised by person (in alphabe
 **Nathan Mills**
 
 - created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
+- Created documentation for testing with JWT Auth (see [Testing with JWT Auth](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Writing-Tests-that-require-JWT-Authorization))
+- Added Front end and backend for displaying the create new flat screen
+- Fixed up members tiles and made them display nice
+- Oversaw group working on Flat members page. Solved multiple issues for them.
+- Added ability to click on a Members Tile to view more details.
 ***
 
 ***
