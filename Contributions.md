@@ -139,3 +139,14 @@ This page includes a table of all contributions, organised by person (in alphabe
 
 - Built login, registration and authorization system
 - Created dependency injection to get controller testing working and wrote user test cases
+***
+
+***
+**Lucas Hsieh (Jung-Chia)**
+
+- Wrote the contribution guideline
+- Wrote the code of conduct
+- Wrote the C# contribution guideline
+- Wrote the React.js contribution guideline
+- Wrote the feature for resetting password via unique E-mail link
+- Set up a SMTP account
