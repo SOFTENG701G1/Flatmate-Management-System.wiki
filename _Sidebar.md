@@ -2,6 +2,7 @@
 * [Data Model](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models)
 * API Documentation
     * [Swagger](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Swagger)
+    * [JWT Authorisation](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/User-Authorization-with-JWT)
     * [Payments API](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Payments-API-Doc)
 * [Testing](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Unit-Testing)
     * [Adding Data to Database](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Creating-Test-Data)
@@ -13,7 +14,6 @@
     * [AutoMapper](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/AutoMapper-Usage)
     * [Repository Pattern](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Repository-Pattern-Usage)
     * [MVP](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/MVP)
-    * [JWT Authorisation](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/User-Authorization-with-JWT)
     * [Labels](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Labels)
 * Meeting Minutes
     * [2020/03/05](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-05)
