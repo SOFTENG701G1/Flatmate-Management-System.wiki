@@ -25,17 +25,12 @@ _example request URL_: https://localhost:5001/api/Payments/User/1
     "description": "electricity"
   },
 ```
-## /api/Payments/Flat/{flatId}
+## /api/Payments/Flat
 
 Method: **GET**
 
 Description: This method is used to get all the Payments that are associated with a flat
 
-### Input
-Path Parameters
-| Parameters    |Format        |       
-| ------------- |------------- |
-| FlatId        |Integer       |
 ### Response
 _example request URL_: https://localhost:5001/api/Payments/Flat/1
 
@@ -53,16 +48,10 @@ _example request URL_: https://localhost:5001/api/Payments/Flat/1
   }
 ```
 
-## /api/Payments/Flat/{flatId}
+## /api/Payments/Flat
 Method: **POST**
 
 Description: This method is used to add a new payment to a flat and add users to that payment
-
-### Input
-Path Parameters
-| Parameters    |Format        |       
-| ------------- |------------- |
-| FlatId        |Integer       |
 
 Body Input
 | Parameters    |Format        |       
