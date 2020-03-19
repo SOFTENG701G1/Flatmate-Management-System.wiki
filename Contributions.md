@@ -167,6 +167,8 @@ This page includes a table of all contributions, organised by person (in alphabe
 
 - Set up the side navigation bar
 - Linked members from backend to frond to display the members
+- Approving PRs
+- Documentation for front end relating to classes for the Members page
 ***
 
 ***
