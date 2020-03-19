@@ -97,7 +97,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Raghav Garg**
+**Raghav Garg**: raghavgarg32
 
 - Initial Unit Testing setup and selected the unit testing framework.
 - Created chores page and added access to it through left menu and URL
@@ -106,7 +106,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Richard Ng**
+**Richard Ng**: Richardng12
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 - Set up base repository pattern for APIs
@@ -121,7 +121,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Wendy Yao**
+**Wendy Yao**: wryao64
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 - created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
@@ -129,28 +129,28 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Lola Garden**
+**Lola Garden**: lolagarden
 
 - Set up automation of backend unit tests to be run upon pull requests and pushes
 - Generated the chores table component for the chore page, populated with dummy data
 ***
 
 ***
-**Dhruv Phadnis**
+**Dhruv Phadnis**: mini
 
 - Payments on the dashboard
 - First demo
 ***
 
 ***
-**Jainal Gandhi**
+**Jainal Gandhi**: JainalGhandi
 
 - Built login, registration and authorization system
 - Created dependency injection to get controller testing working and wrote user test cases
 ***
 
 ***
-**Lucas Hsieh (Jung-Chia)**
+**Lucas Hsieh (Jung-Chia)**: 
 
 - Wrote the contribution guideline
 - Wrote the code of conduct
