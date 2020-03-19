@@ -65,6 +65,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 **Ken Fong**: DragonMeme
 
 - worked on Payments front-end main view.
+- added basic API get requests from back-end to Payments page (User Payments and Contributors)
 ***
 
 ***
