@@ -4,6 +4,7 @@
     * [Swagger](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Swagger)
     * [JWT Authorisation](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/User-Authorization-with-JWT)
     * [Payments API](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Payments-API-Doc)
+* Front End Documentation
 * [Testing](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Unit-Testing)
     * [Adding Data to Database](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Creating-Test-Data)
     * [Tests with JWT Auth](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Writing-Tests-that-require-JWT-Authorization)
