@@ -28,6 +28,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 - worked on the home page
 - worked on the registration/create account page
 - worked on the forgot/reset password page
+- worked on MVP documentation
 ***
 
 ***
