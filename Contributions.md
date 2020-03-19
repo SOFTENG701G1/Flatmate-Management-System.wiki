@@ -194,6 +194,6 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Worked on flat API to get members in flat and unit tests
 - Worked on flat API to remove members in flat and unit tests
 - Documentation for flat API
-- Handled PRs relating to flat member pages.
+- Handled PRs relating to flat member pages
 
 ***
