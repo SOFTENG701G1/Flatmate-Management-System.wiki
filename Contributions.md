@@ -150,7 +150,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Lucas Hsieh (Jung-Chia)**: 
+**Lucas Hsieh (Jung-Chia)**: jhsi517 
 
 - Wrote the contribution guideline
 - Wrote the code of conduct
