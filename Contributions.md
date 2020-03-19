@@ -166,3 +166,13 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Set up the side navigation bar
 - Linked members from backend to frond to display the members
 ***
+
+***
+**James Beach**: jbea599
+
+- Set up issue templates
+- Implemented tabbing and scrolling function for chores page
+- Lofi designs and brainstorming chores page
+- Approving issues and PRs
+
+***
