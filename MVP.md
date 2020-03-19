@@ -19,3 +19,5 @@
   * Add chores and assign them to a flatmate
   * View your assigned chores on the dashboard
 * Shopping/Groceries List
+  * Can add/remove/edit things in the shopping list
+  * Can link to payments so that once something is bought it appears in payments and is assigned to the relevant people
