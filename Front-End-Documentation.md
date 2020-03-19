@@ -5,6 +5,8 @@ This class is to set up the styling for the tiles for the members page. Receives
 
 [[/images/JSONData.png]]
 # NewFlat
-This class is used when a user has no flat associated to them and want to create a new flat in the system. 
+This class is used when a user has no flat associated to them and want to create a new flat in the system. This feature is completely functional.
 # UserDetails
-This class has been implemented to obtain the data received as a JSON and it has been styled to show up as a pop up box on the screen when clicking on the member tile.
+This class has been implemented to obtain the data received as a JSON and it has been styled to show up as a pop up box on the screen when clicking on the member tile. This feature is completely functional.
+#Future features
+Deleting members from flats is another feature that could be completed and more features down the line could include a message board for the flat.
