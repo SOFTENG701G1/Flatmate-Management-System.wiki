@@ -1,3 +1,4 @@
+## Completed Work
 * User accounts and flats
   * Users can make an account for themselves
   * Users can create a new flat or add themselves to an existing flat
@@ -8,7 +9,7 @@
     * Fixed cost
     * Variable cost (has to be input every period)
 
-## Work for the next group to continue on with 
+## Future Work 
 * Away/Home Scheduling 
   * Flatmates can schedule when they're away/gone home 
   * Everyone can view these schedules
