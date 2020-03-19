@@ -84,7 +84,7 @@ STATUS CODE: 200 OK
 # /api/Flat/creatflat/
 Method: GET
 
-Description: This method is used to add one user with his username to the flat that the logged-in user lives in 
+Description: This method is used to creat one new flat 
 
 
 ## Response
@@ -105,6 +105,71 @@ STATUS CODE: 200 OK
       "medicalInformation": "string",
       "bankAccount": "string",
       "hashedPassword": "string"
+    }
+  ]
+}
+```
+
+# /api/Flat/getmembers/
+Method: GET
+
+Description: This method is used to show more detailed information of members in one flat 
+
+
+## Response
+example request URL: https://localhost:44394/api/Flat/getmembers/
+
+STATUS CODE: 200 OK
+```
+{
+  "flatMembers": [
+    {
+      "id": 0,
+      "userName": "YinWang",
+      "firstName": "Yin",
+      "lastName": "Wang",
+      "dateOfBirth": "1994-12-23T00:00:00",
+      "phoneNumber": "0279284492",
+      "email": "YinWang@qq.com",
+      "medicalInformation": "N/A",
+      "bankAccount": "00-0000-0000000-000",
+      "hashedPassword": null
+    },
+    {
+      "id": 0,
+      "userName": "TreesAreGreen",
+      "firstName": "Teresa",
+      "lastName": "Green",
+      "dateOfBirth": "1996-02-12T00:00:00",
+      "phoneNumber": "0228937228",
+      "email": "GreenTrees@Yahoo.com",
+      "medicalInformation": "Vegan, Gluten-Free, Lactose Intolerant",
+      "bankAccount": "12-3456-1234567-123",
+      "hashedPassword": null
+    },
+    {
+      "id": 0,
+      "userName": "BeboBryan",
+      "firstName": "Bryan",
+      "lastName": "Ang",
+      "dateOfBirth": "1984-02-09T00:00:00",
+      "phoneNumber": "02243926392",
+      "email": "BryanAng@Gmail.com",
+      "medicalInformation": "N/A",
+      "bankAccount": "98-7654-3211234-210",
+      "hashedPassword": null
+    },
+    {
+      "id": 0,
+      "userName": "TonOfClay",
+      "firstName": "Clay",
+      "lastName": "Ton",
+      "dateOfBirth": "1985-06-16T00:00:00",
+      "phoneNumber": "02106849475",
+      "email": "ClayTon@Gmail.com",
+      "medicalInformation": "N/A",
+      "bankAccount": "11-5723-2835024-110",
+      "hashedPassword": null
     }
   ]
 }
