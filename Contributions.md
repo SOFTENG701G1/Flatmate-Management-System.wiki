@@ -144,7 +144,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Jainal Gandhi**: JainalGhandi
+**Jainal Gandhi**: JainalGandhi
 
 - Built login, registration and authorization system
 - Created dependency injection to get controller testing working and wrote user test cases
