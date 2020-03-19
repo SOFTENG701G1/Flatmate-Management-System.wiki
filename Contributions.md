@@ -3,7 +3,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ### Format: 
 
 ***
-**Some Contributor**
+**Some Contributor**: **GithubName**
 - Contribution
 - Contribution, something else
 ***
@@ -20,7 +20,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Gargi Bansal**
+**Gargi Bansal**: gargi-bansal
 
 - created lo-fi prototypes (see [Low-fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 - created hi-fi designs (see [High Fidelity Designs](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/High-Fidelity-Design))
@@ -31,7 +31,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Hong Shi**
+**Hong Shi**: HongShi10
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 - Worked on AutoMapper
@@ -45,7 +45,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Jed Robertson**
+**Jed Robertson**: JedLJRobertson
 
 - set up Github, C# project skeleton and React project skeleton and SQLite integration
 - built login and authorisation system
@@ -55,20 +55,20 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Jun Han Zhu**
+**Jun Han Zhu**: tomatopaste202
 
 - worked on Payments front-end modal views.
 - worked on git etiquette documentation.
 ***
 
 ***
-**Ken Fong**
+**Ken Fong**: DragonMeme
 
 - worked on Payments front-end main view.
 ***
 
 ***
-**Madeleine Beagley**
+**Madeleine Beagley**: maddiebeagley
 
 - Assisted in the initial setup of our automated test framework (issue 30)
 - Generated chore list sub-component of dashboard populated with dummy data (issue 41)
@@ -77,7 +77,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Mitchell Faulconbridge**
+**Mitchell Faulconbridge**: mitchfaulcon
 
 - built login and authorisation system
 - Linked registration frontend to backend
@@ -85,7 +85,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Nathan Mills**
+**Nathan Mills**: NathanMills1
 
 - created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 - Created documentation for testing with JWT Auth (see [Testing with JWT Auth](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Writing-Tests-that-require-JWT-Authorization))
