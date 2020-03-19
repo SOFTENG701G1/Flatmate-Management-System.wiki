@@ -178,6 +178,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 
 ***
 
+***
 **Joshua Kim **: style0403
 - Set up the search bar on Members page for adding members.
 - Handled PRs relating to flat members page.
