@@ -17,7 +17,7 @@ example request URL: https://localhost:44394/api/Flat/display
 STATUS CODE: 200
 	
 Response body
-[
+`[
   {
     "userName": "BeboBryan",
     "firstName": "Bryan",
@@ -42,28 +42,27 @@ Response body
     "lastName": "Wang",
     "email": "YinWang@qq.com"
   }
-]
+]`
 
 # /api/Payments/Flat
 Method: GET
 
 Description: This method is used to add one user to the flat that the logged in user lives in 
 The result code meaning enum
-        /// <summary>
-        /// 0  Default/Nothing
-        /// 1  Success
-        /// 2  NoUser
-        /// 3  NoFlat
-        /// 4  UserAlreadyInFlat
-        /// 5  UserInOtherFlat
-        /// </summary>
+`        /// <summary>`
+        `/// 0  Default/Nothing`
+        `/// 1  Success`
+        `/// 2  NoUser`
+        `/// 3  NoFlat`
+        `/// 4  UserAlreadyInFlat`
+        `/// 5  UserInOtherFlat`
+        `/// </summary>`
 
 ## Response
 example request URL: https://localhost:44394/api/Flat/AddUserToFlat/TestUser2
 
 STATUS CODE: 200 OK
-
-{
+`{
   "addedUser": {
     "id": 999,
     "userName": "TestUser2",
@@ -77,4 +76,5 @@ STATUS CODE: 200 OK
     "hashedPassword": "AQAAAAEAACcQAAAAEBuR1UrmeN466pDREWZHZ7uy8RkhO80iPlMes0vvrWQ4tNEtOIjXQBqyiIAXfnHTFg=="
   },
   "resultCode": 1
-}
+}`
+
