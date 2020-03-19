@@ -6,7 +6,7 @@
 4. Send the Payment API request
 
 
-# /api/Flat/display
+# 1. /api/Flat/display
 Method: GET
 
 Description: This method is used to get all the members in the flat that the logged-in user live in
@@ -45,7 +45,8 @@ Response body
    }
  ]
 ```
-# /api/Flat/AddUserToFlat/username
+
+# 2.  /api/Flat/AddUserToFlat/username
 Method: GET
 
 Description: This method is used to add one user with his username to the flat that the logged-in user lives in 
@@ -81,7 +82,8 @@ STATUS CODE: 200 OK
   "resultCode": 1
 }
 ```
-# /api/Flat/creatflat/
+
+# 3. /api/Flat/creatflat/
 Method: GET
 
 Description: This method is used to creat one new flat 
@@ -110,7 +112,7 @@ STATUS CODE: 200 OK
 }
 ```
 
-# /api/Flat/getmembers/
+# 4. /api/Flat/getmembers/
 Method: GET
 
 Description: This method is used to show more detailed information of members in one flat 
