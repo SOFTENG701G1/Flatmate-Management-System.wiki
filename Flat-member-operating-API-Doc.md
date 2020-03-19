@@ -93,10 +93,14 @@ Description: This method is used to creat one new flat
 example request URL: https://localhost:44394/api/Flat/creatflat/
 
 STATUS CODE: 201  > Able to find the user and create a new flat for them
+
 STATUS CODE: 401  > Not an authorized user
+
 STATUS CODE: 403  > Attempting to create a new flat while already part of one
 
+
 return data format as below, the JSON representation of the users newly created flat
+
 ```
 {
   "flatMembers": [
