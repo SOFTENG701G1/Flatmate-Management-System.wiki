@@ -12,3 +12,12 @@
 ![Payment](https://i.imgur.com/bpb4yX4.jpg)
 * This panel is missing the side navigation menu, however it will be visible
 * Left panel containing current payments is scrollable
+
+[Chores](https://imgur.com/ogP5nVE)
+![Chores](https://i.imgur.com/ogP5nVE.png)
+* Chores screen for adding new chores and seeing overview of the whole flats chores
+* Would update weekly (further implementation)
+* Tabs to sort by flat member or the whole flat
+* Can click on chore to get longer description, red button (placeholder) to edit the chore, green box (placeholder) to mark the chore as complete
+* Add chore button at the bottom creates popup to add a chore
+
