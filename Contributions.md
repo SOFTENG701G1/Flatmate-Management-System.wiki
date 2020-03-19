@@ -10,7 +10,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 
 ### Contributors:
 ***
-**Bryan Ang**
+**Bryan Ang**: ZianYangAng
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 - Worked on AutoMapper
