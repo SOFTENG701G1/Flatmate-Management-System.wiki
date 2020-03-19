@@ -15,6 +15,7 @@
     * [Repository Pattern](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Repository-Pattern-Usage)
     * [MVP](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/MVP)
     * [Labels](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Labels)
+    * [SMTP Setup](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/SMTP-Server-Account-and-Usage)
 * Meeting Minutes
     * [2020/03/05](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-05)
     * [2020/03/09](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-09)
