@@ -74,6 +74,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Assisted in the initial setup of our automated test framework (issue 30)
 - Generated chore list sub-component of dashboard populated with dummy data (issue 41)
 - Generified chore list component to display dummy data for a supermarket list (issue 43)
+- Reviewed many PRs
 - Sub-team lead
 ***
 
