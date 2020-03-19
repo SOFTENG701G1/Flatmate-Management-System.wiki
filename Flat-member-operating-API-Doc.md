@@ -45,7 +45,7 @@ Response body
    }
  ]
 ```
-# /api/Payments/Flat
+# /api/Flat/AddUserToFlat/username
 Method: GET
 
 Description: This method is used to add one user with his username to the flat that the logged-in user lives in 
@@ -81,4 +81,31 @@ STATUS CODE: 200 OK
   "resultCode": 1
 }
 ```
+# /api/Flat/creatflat/
+Method: GET
 
+Description: This method is used to add one user with his username to the flat that the logged-in user lives in 
+
+
+## Response
+example request URL: https://localhost:44394/api/Flat/creatflat/
+
+STATUS CODE: 200 OK
+```
+{
+  "flatMembers": [
+    {
+      "id": 0,
+      "userName": "string",
+      "firstName": "string",
+      "lastName": "string",
+      "dateOfBirth": "2020-03-19T07:16:09.584Z",
+      "phoneNumber": "string",
+      "email": "string",
+      "medicalInformation": "string",
+      "bankAccount": "string",
+      "hashedPassword": "string"
+    }
+  ]
+}
+```
