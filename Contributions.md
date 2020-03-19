@@ -160,6 +160,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Wrote the feature for resetting password via unique E-mail link (Backend)
 - Set up a SMTP account
 ***
+***
 **Yathu Mohanathas**: yathu03
 
 - Set up the side navigation bar
