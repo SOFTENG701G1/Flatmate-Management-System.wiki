@@ -51,14 +51,14 @@ Method: GET
 Description: This method is used to add one user with his username to the flat that the logged-in user lives in 
 The result code meaning enum
 ```
-`        /// <summary>`
-        `/// 0  Default/Nothing`
-        `/// 1  Success`
-        `/// 2  NoUser`
-        `/// 3  NoFlat`
-        `/// 4  UserAlreadyInFlat`
-        `/// 5  UserInOtherFlat`
-        `/// </summary>`
+        /// <summary>`
+        /// 0  Default/Nothing`
+        /// 1  Success`
+        /// 2  NoUser`
+        /// 3  NoFlat`
+        /// 4  UserAlreadyInFlat`
+        /// 5  UserInOtherFlat`
+        /// </summary>`
 ```
 ## Response
 example request URL: https://localhost:44394/api/Flat/AddUserToFlat/TestUser2
