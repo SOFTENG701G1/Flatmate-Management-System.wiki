@@ -1,4 +1,4 @@
-## All flat member operating API endpoints require authorisation to enable authorisation follow these steps
+## All flat member operating API endpoints require authorization to enable authorization to follow these steps
 
 1. Call the user Login endpoint
 2. retrieve the token from the response of the login
@@ -9,7 +9,7 @@
 # /api/Flat/display
 Method: GET
 
-Description: This method is used to get all the members in the flat that the logged in user live in
+Description: This method is used to get all the members in the flat that the logged-in user live in
 
 ## Response
 example request URL: https://localhost:44394/api/Flat/display
@@ -17,37 +17,37 @@ example request URL: https://localhost:44394/api/Flat/display
 STATUS CODE: 200
 	
 Response body
-`[
-  {
-    "userName": "BeboBryan",
-    "firstName": "Bryan",
-    "lastName": "Ang",
-    "email": "BryanAng@Gmail.com"
-  },
-  {
-    "userName": "TonOfClay",
-    "firstName": "Clay",
-    "lastName": "Ton",
-    "email": "ClayTon@Gmail.com"
-  },
-  {
-    "userName": "TreesAreGreen",
-    "firstName": "Teresa",
-    "lastName": "Green",
-    "email": "GreenTrees@Yahoo.com"
-  },
-  {
-    "userName": "YinWang",
-    "firstName": "Yin",
-    "lastName": "Wang",
-    "email": "YinWang@qq.com"
-  }
-]`
+> [
+>   {
+>     "userName": "BeboBryan",
+>     "firstName": "Bryan",
+>     "lastName": "Ang",
+>     "email": "BryanAng@Gmail.com"
+>   },
+>   {
+>     "userName": "TonOfClay",
+>     "firstName": "Clay",
+>     "lastName": "Ton",
+>     "email": "ClayTon@Gmail.com"
+>   },
+>   {
+>     "userName": "TreesAreGreen",
+>     "firstName": "Teresa",
+>     "lastName": "Green",
+>     "email": "GreenTrees@Yahoo.com"
+>   },
+>   {
+>     "userName": "YinWang",
+>     "firstName": "Yin",
+>     "lastName": "Wang",
+>     "email": "YinWang@qq.com"
+>   }
+> ]
 
 # /api/Payments/Flat
 Method: GET
 
-Description: This method is used to add one user to the flat that the logged in user lives in 
+Description: This method is used to add one user with his username to the flat that the logged-in user lives in 
 The result code meaning enum
 `        /// <summary>`
         `/// 0  Default/Nothing`
