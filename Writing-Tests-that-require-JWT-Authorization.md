@@ -6,7 +6,6 @@ The code would look like the following:
 
 ```
 DefaultHttpContext httpContext = new DefaultHttpContext();
-GenericIdentity MyIdentity = new GenericIdentity("User");
 ClaimsIdentity objClaim = new ClaimsIdentity(new List<Claim> { new Claim(ClaimTypes.NameIdentifier, "InsertIdHere") });
 
 _flatController = new FlatController(_context);
