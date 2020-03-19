@@ -5,7 +5,7 @@
     * [JWT Authorisation](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/User-Authorization-with-JWT)
     * [Payments API](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Payments-API-Doc)
     * [Flats API](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Flat-API-Doc)
-* Front End Documentation
+* Front End Documentation (https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Front-End-Documentation)
     
 * [Testing](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Unit-Testing)
     * [Adding Data to Database](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Creating-Test-Data)
