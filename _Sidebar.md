@@ -1,5 +1,6 @@
 * [Home](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki) 
 * [Data Model](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models)
+* [Architecture](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Architecture)
 * API Documentation
     * [Swagger](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Swagger)
     * [JWT Authorisation](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/User-Authorization-with-JWT)
