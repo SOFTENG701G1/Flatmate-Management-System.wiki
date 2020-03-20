@@ -11,8 +11,8 @@ Body Input
 _Request Body example_
 ```
 {
-    "username": "YinWang"
-    "password": "password"
+    "username": "string"
+    "password": "string"
 }
 ```
 
@@ -24,8 +24,6 @@ _example request URL:_ https://localhost:5001/api/User/login
 `STATUS CODE: 403 FORBIDDEN` Incorrect password
 
 `STATUS CODE: 200 OK` Successful login
-
-The response of a successful login
 ```
 {
     "userName": "string",
@@ -98,21 +96,86 @@ Body Input
 _Request Body example_
 ```
 {
-    "userOrEmail": "YinWang"
+    "userOrEmail": "string"
 }
 ```
 
 ### Response
-_example request URL:_ https://localhost:5001/api/User/resetPassWord
+_example request URL:_ https://localhost:5001/api/User/forgotPassword
 
 `STATUS CODE: 404 NOT FOUND` Invalid username/email sent
 
 `STATUS CODE: 200 OK` 
-
-The response of a successful request password change
 ```
 {
     "email": "string",
     "resetToken": "<Password reset token>"
+}
+```
+
+# 5. /api/User/check
+Method: **POST**
+
+Description: Checks if an account with the specified username or email exists
+
+Body Input
+| Parameters    |Format        |       
+| ------------- |------------- |
+| registerRequest       |RegisterRequestDTO Object|
+
+_Request Body examples_
+```
+{
+    "userName": "string"
+    "email": "string"
+}
+```
+
+### Response
+_example request URL:_ https://localhost:5001/api/User/check
+
+`STATUS CODE: 400 BAD REQUEST` username already exists
+
+`STATUS CODE: 409 CONFLICT` email already exists
+
+`STATUS CODE: 200 OK` username and password available
+
+# 6. /api/User/register
+Method: **POST**
+
+Description: Registers a user with the specified parameters
+
+Body Input
+| Parameters    |Format        |       
+| ------------- |------------- |
+| registerRequest       |RegisterRequestDTO Object|
+
+_Request Body examples_
+```
+{
+    "userName": "string",
+    "firstName": "string",
+    "lastName": "string",
+    "dateOfBirth": "2020-03-16T04:25:50.783Z",
+    "phoneNumber": "0",
+    "email": "string",
+    "medicalInformation": "string",
+    "bankAccount": "string",
+    "password": "string"
+}
+```
+
+### Response
+_example request URL:_ https://localhost:5001/api/User/register
+
+`STATUS CODE: 400 BAD REQUEST` username, email, phoneNumber or password are strings empty
+
+`STATUS CODE: 409 CONFLICT` username, email or phoneNumber already used in database
+
+`STATUS CODE: 200 OK` account was created
+```
+{
+    "userName": "string",
+    "token": "<JWT token here>"
 }
 ```
