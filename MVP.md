@@ -5,6 +5,9 @@
   * Users can see information about other members in their flat
 * Payment management
   * Users can input cost 
+  * Specify which user has contributed to the payment
+    * Update data model for Payments
+    * Update front end to take into account users that have paid and haven't 
   * Users can add scheduled/recurring costs which can be of the following types:
     * Fixed cost
     * Variable cost (has to be input every period)
