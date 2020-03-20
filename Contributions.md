@@ -14,8 +14,11 @@ This page includes a table of all contributions, organised by person (in alphabe
 
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 - Worked on AutoMapper
-- Worked on Payments api
-- Set up base data model for connection to database
+- Worked on Payments API
+- Set up base data model for connection to the database
+- Updated documentation for payment endpoints on swagger
+- Worked on both the Payment and ViewPayment components 
+- Worked on authentication for Payment API
 
 ***
 
