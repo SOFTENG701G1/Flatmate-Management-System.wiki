@@ -8,7 +8,7 @@
 * Chores
 
 # Diagram
-![image](https://user-images.githubusercontent.com/37763078/76723396-f5da1480-67ab-11ea-8d92-78a1bbf7db2f.png)
+![image](https://user-images.githubusercontent.com/37763078/77153217-429c5300-6afe-11ea-98fd-4ea21fc84249.png)
 
 # Description
 ## Flat
