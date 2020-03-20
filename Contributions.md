@@ -23,6 +23,13 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
+**Dhruv Phadnis**: mini
+
+- Payments on the dashboard
+- First demo
+***
+
+***
 **Gargi Bansal**: gargi-bansal
 
 - created lo-fi prototypes (see [Low-fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
@@ -49,6 +56,24 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
+**Jainal Gandhi**: JainalGandhi
+
+- Built login, registration and authorization system
+- Created dependency injection to get controller testing working 
+- Wrote user unit test cases
+***
+
+***
+**James Beach**: jbea599
+
+- Set up issue templates
+- Implemented tabbing and scrolling function for chores page
+- Lofi designs and brainstorming chores page
+- Approving issues and PRs
+
+***
+
+***
 **Jed Robertson**: JedLJRobertson
 
 - set up Github, C# project skeleton and React project skeleton and SQLite integration
@@ -56,6 +81,13 @@ This page includes a table of all contributions, organised by person (in alphabe
 - built login page, and frontend JWT storage (for storing authentication information)
 - restyled frontend to comply with the HiFi concepts the group agreed on
 - Lots of PRs!
+***
+
+***
+**Joshua Kim**: style0403
+- Set up the search bar on Members page for adding members.
+- Handled PRs relating to flat members page.
+
 ***
 
 ***
@@ -70,6 +102,24 @@ This page includes a table of all contributions, organised by person (in alphabe
 
 - worked on Payments front-end main view.
 - added basic API get requests from back-end to Payments page (User Payments and Contributors)
+***
+
+***
+**Lola Garden**: lolagarden
+
+- Set up automation of backend unit tests to be run upon pull requests and pushes
+- Generated the chores table component for the chore page, populated with dummy data
+***
+
+***
+**Lucas Hsieh (Jung-Chia)**: jhsi517 
+
+- Wrote the contribution guideline
+- Wrote the code of conduct
+- Wrote the C# contribution guideline
+- Wrote the React.js contribution guideline
+- Wrote the feature for resetting password via unique E-mail link (Backend)
+- Set up a SMTP account
 ***
 
 ***
@@ -135,61 +185,12 @@ This page includes a table of all contributions, organised by person (in alphabe
 ***
 
 ***
-**Lola Garden**: lolagarden
-
-- Set up automation of backend unit tests to be run upon pull requests and pushes
-- Generated the chores table component for the chore page, populated with dummy data
-***
-
-***
-**Dhruv Phadnis**: mini
-
-- Payments on the dashboard
-- First demo
-***
-
-***
-**Jainal Gandhi**: JainalGandhi
-
-- Built login, registration and authorization system
-- Created dependency injection to get controller testing working 
-- Wrote user unit test cases
-***
-
-***
-**Lucas Hsieh (Jung-Chia)**: jhsi517 
-
-- Wrote the contribution guideline
-- Wrote the code of conduct
-- Wrote the C# contribution guideline
-- Wrote the React.js contribution guideline
-- Wrote the feature for resetting password via unique E-mail link (Backend)
-- Set up a SMTP account
-***
-***
 **Yathu Mohanathas**: yathu03
 
 - Set up the side navigation bar
 - Linked members from backend to frond to display the members
 - Approving PRs
 - Documentation for front end relating to classes for the Members page
-***
-
-***
-**James Beach**: jbea599
-
-- Set up issue templates
-- Implemented tabbing and scrolling function for chores page
-- Lofi designs and brainstorming chores page
-- Approving issues and PRs
-
-***
-
-***
-**Joshua Kim**: style0403
-- Set up the search bar on Members page for adding members.
-- Handled PRs relating to flat members page.
-
 ***
 
 ***
