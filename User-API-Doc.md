@@ -44,7 +44,7 @@ Body Input
 _Request Body example_
 ```
 {
-    "email": "YinWang@gmail.com"
+    "email": "string"
     "resetToken": "<reset token here>"
 }
 ```
@@ -69,8 +69,8 @@ Body Input
 _Request Body example_
 ```
 {
-    "email": "YinWang@gmail.com"
-    "password": "newpassword123"
+    "email": "string"
+    "password": "string"
 }
 ```
 
