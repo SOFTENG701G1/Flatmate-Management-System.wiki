@@ -174,6 +174,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 - wrote documentation for License
 - wrote documentation for Repository Pattern Usage
 - wrote documentation for Swagger
+- created architecture diagram (see [Architecture](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Architecture))
 ***
 
 ***
@@ -182,6 +183,7 @@ This page includes a table of all contributions, organised by person (in alphabe
 - created data models (see [Data Models](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Data-Models))
 - created lo-fi prototypes (see [Low fi Prototype](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype))
 - wrote Payment unit tests
+- created architecture diagram (see [Architecture](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Architecture))
 ***
 
 ***
