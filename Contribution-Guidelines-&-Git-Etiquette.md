@@ -28,7 +28,8 @@ Fixing a bug? Make sure you added a test reproducing the issue.
 
 ### Make sure tests pass
 
-All our projects' unit tests can be run by typing `yarn test` at the root of the project. You may need to install dependencies like `mocha`, `chai`, or `sinon`.
+Front-end tests can be ran with `npm test` (there are none currently).
+Back-end tests can be ran in Visual Studio (or your preferred IDE) [add instructions for CLI later :)].
 
 ### Keep your commit history short and clean
 
