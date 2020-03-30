@@ -154,6 +154,8 @@ Description: Remove a member out of a flat
 
 ## Response
 _example request URL_: https://localhost:44394/api/Flat/YinWang
+
+
 The response body is the flat members. The user have successfully remove her/himself from the flat, and be redirected to create flat page.
 `StatusCode: 202 ACCEPTED`
 
