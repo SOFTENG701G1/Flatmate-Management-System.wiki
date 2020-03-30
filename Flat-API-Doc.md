@@ -146,3 +146,31 @@ _The JSON representation of the user's newly created flat_
 }
 ```
 
+
+# 4. /api/Flat/deleteUserName
+Method: **DELETE**
+
+Description: Remove a member out of a flat
+
+## Response
+The response body is the flat members. The user have successfully remove her/himself from the flat, and be redirected to create flat page.
+`StatusCode: 202 ACCEPTED`
+
+```	
+   {
+    "flatMembers": [
+        {
+            "id": 0,
+            "userName": "BeboBryan",
+            "firstName": "Bryan",
+            "lastName": "Ang",
+            "dateOfBirth": "1984-02-09T00:00:00",
+            "phoneNumber": "02243926392",
+            "email": "BryanAng@Gmail.com",
+            "medicalInformation": "N/A",
+            "bankAccount": "98-7654-3211234-210",
+            ... (see api/Flat/getMembers)
+        } ...
+    ]
+} 
+```
