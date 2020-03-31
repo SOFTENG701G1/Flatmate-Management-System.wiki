@@ -1,4 +1,4 @@
-# Justification for labels
+# Labels
 
 
 ### Approved
@@ -6,9 +6,6 @@
 
 ### Feature
 * A feature tag was necessary to indicate whether an issue was relating to new functionality, or whether it was pertaining to some other tagged issue. This helped our team members decide whether they wanted to tackle a particular feature, or if they just wanted to work on documentation/bugs for the day.
-
-### Front-end & Back-end
-* These labels were useful in order to separate issues for clarity purposes. This allowed each functional sub-team to work on issues that were related to their specific 
 
 ### Documentation
 * This tag helped separate code functionality form code documentation and wiki documentation, this helped code reviewers find what they were looking for.
@@ -25,3 +22,18 @@
 
 ### Duplicate
 * Any duplicate issues were linked to the main issue, and closed with a relevant linked description.
+
+## Sub-team Labels
+These labels were useful in order to separate issues for clarity purposes. This allowed each functional sub-team to work on issues that were related to their specific. Group 1 has added labels for Payments, Flats and Chores to associate issues with the area of functionality. This will help teams for each area be able to focus on their specific issues.
+
+### Front-end & Back-end
+* These labels specify if the issue / PR is associated with front-end or back-end code.
+
+### Payments
+* Issues that relate to payments, such as allowing users to make payments or add payments.
+
+### Flats
+* Issues that relate to flat members, such as creating flats or adding users to flats.
+
+### Chores
+* Issues that relate to chores, such as adding chores or tracking chores.
