@@ -39,7 +39,7 @@ These labels were useful in order to separate issues for clarity purposes. This 
 * Issues that relate to payments, such as allowing users to make payments or add payments.
 
 ### Flats
-* Issues that relate to flat members, such as creating flats or adding users to flats.
+* Issues that relate to flat members, such as creating flats or adding users to flats. This also includes issues that relate to account/users functionality.
 
 ### Chores
 * Issues that relate to chores, such as adding chores or tracking chores.
