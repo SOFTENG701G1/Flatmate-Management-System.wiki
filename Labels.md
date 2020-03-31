@@ -23,6 +23,9 @@
 ### Duplicate
 * Any duplicate issues were linked to the main issue, and closed with a relevant linked description.
 
+## Good first issue
+* Good for newcomers looking to make their first contribution. Issues will tend to be easier to pick up and help the assignee learn the codebase.
+
 ## Sub-team Labels
 These labels were useful in order to separate issues for clarity purposes. This allowed each functional sub-team to work on issues that were related to their specific. Group 1 has added labels for Payments, Flats and Chores to associate issues with the area of functionality. This will help teams for each area be able to focus on their specific issues.
 
