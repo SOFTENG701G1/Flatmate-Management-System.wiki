@@ -19,7 +19,6 @@ Represents a singular flat tenant.
 
 Primary key: username the user registers with
 
-(Need to add BankAccount field)
 
 ## Payment
 Represents all the payments a user can make towards the flat.
