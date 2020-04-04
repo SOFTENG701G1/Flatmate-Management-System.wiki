@@ -179,3 +179,22 @@ _example request URL:_ https://localhost:5001/api/User/register
     "token": "<JWT token here>"
 }
 ```
+
+## /api/User/getUserID
+Method: **GET**
+
+Description: This method is used to get the user id that is associated with a user that is currently logged in
+
+### Response
+_example request URL_: https://localhost:5001/api/User/getUserID
+
+`STATUS CODE: 200`
+```
+{
+    "id": 1000,
+  },
+```
+
+
+`STATUS CODE: 401 UNAUTHORIZED ` No user is currently logged in
+
