@@ -92,6 +92,6 @@ Description: Remove a chore
 ### Response
 `STATUS CODE: 200 OK` Chore deleted
 
-`STATUS CODE: 400 BAD REQUEST` Assignee id does not exist
+`STATUS CODE: 400 BAD REQUEST` Chore id does not exist
 
 `STATUS CODE: 401 UNAUTHORIZED` User not logged in
