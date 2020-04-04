@@ -11,7 +11,7 @@
 | title  | string |
 | description | string |
 | assignee | int (user id) |
-| due_date | datetime string YYYY-MM-DDTHH::MM:SS |
+| due_date | datetime string YYYY-MM-DDTHH::MM:SSZ |
 | completed | bool |
 | recurring | bool |
 
