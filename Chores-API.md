@@ -31,14 +31,18 @@ _Request Body example_
   "chore_id": 0,
   "title": "dishes",
   "description": "do the dishes and put them away",
-  "asignee": 22,
+  "assignee": 22,
   "due_date": "2020-03-16T04:25:50.783Z",
   "completed": 0,
   "recurring": 0
 }
 ```
 ### Response
-`STATUS CODE: 200 OK`
+`STATUS CODE: 200 OK` Added chore successfully
+
+`STATUS CODE: 400 BAD REQUEST` Assignee id does not exist
+
+`STATUS CODE: 401 UNAUTHORIZED` User not logged in
 
 ## /api/Chores/Flat
 Method: **Get**
@@ -49,7 +53,11 @@ Description: Returns a list of chores associated with the current flat
 None
 
 ### Response
-`STATUS CODE: 200 OK`
+`STATUS CODE: 200 OK` Returned chores successfully
+
+`STATUS CODE: 400 BAD REQUEST` User does not belong to a flat
+
+`STATUS CODE: 401 UNAUTHORIZED` User not logged in
 
 List of Chores DTO
 
@@ -64,7 +72,11 @@ Description: Mark a chore as completed
 | chore_id | integer |
 
 ### Response
-`STATUS CODE: 200 OK`
+`STATUS CODE: 200 OK` Chore marked as completed
+
+`STATUS CODE: 400 BAD REQUEST` Chore id does not exist
+
+`STATUS CODE: 401 UNAUTHORIZED` User not logged in
 
 
 ## /api/Chores/{ChoreId}
@@ -78,5 +90,8 @@ Description: Remove a chore
 | chore_id | integer |
 
 ### Response
-`STATUS CODE: 200 OK`
+`STATUS CODE: 200 OK` Chore deleted
 
+`STATUS CODE: 400 BAD REQUEST` Assignee id does not exist
+
+`STATUS CODE: 401 UNAUTHORIZED` User not logged in
