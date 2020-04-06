@@ -7,13 +7,13 @@
 ## Chore DTO:
 | Parameters    |Format        |       
 | ------------- |------------- |
-| chore_id  | integer |
-| title  | string |
-| description | string |
-| assignee | int (user id) |
-| due_date | datetime string YYYY-MM-DDTHH::MM:SSZ |
-| completed | bool |
-| recurring | bool |
+| Id  | integer |
+| Title  | string |
+| Description | string |
+| Assignee | int (user id) |
+| DueDate | datetime string YYYY-MM-DDTHH::MM:SSZ |
+| Completed | bool |
+| Recurring | bool |
 
 ## /api/Chores/Flat
 Method: **POST**
