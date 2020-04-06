@@ -207,3 +207,11 @@ This page includes a table of all contributions, organised by person (in alphabe
 - Handled PRs relating to flat member pages
 
 ***
+
+***
+**Wulei Gui**: wgui783
+- Worked on flat API to add members to flat and unit tests
+- Documentation for flat API
+- Wiki page backend-flat API page
+
+***
