@@ -13,7 +13,7 @@
     * [Adding Data to Database](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Creating-Test-Data)
     * [Tests with JWT Auth](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Writing-Tests-that-require-JWT-Authorization)
 * Prototyping
-    * [Lo-Fi](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Low-fi-Prototype)
+    * [Lo-Fi](https://github.com/SOFTENG701G1/Flatmate-Management-System/wiki/Lo-fi-Prototype)
     * [Hi-Fi](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/High-Fidelity-Design)
 * Other
     * [AutoMapper](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/AutoMapper-Usage)
