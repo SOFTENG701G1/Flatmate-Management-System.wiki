@@ -22,10 +22,8 @@
     * [Labels](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Labels)
     * [SMTP Setup](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/SMTP-Server-Account-and-Usage)
 * Meeting Minutes
-    * [2020/03/05](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-05)
-    * [2020/03/09](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-09)
-    * [2020/03/11](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-11)
-    * [2020/03/16](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes-2020-03-16)
+    * [Chores Team](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Chores-Meeting-Minutes)
+    * [Past Meetings](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes)
 * [Contributing Guidelines and Etiquitte](https://github.com/SOFTENG701G1/Flatmate-Management-System/blob/master/CONTRIBUTING.md)
 * [Labels](https://github.com/SOFTENG701G1/Flatmate-Management-System/wiki/Labels)
 * [Contributions](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Contributions)
