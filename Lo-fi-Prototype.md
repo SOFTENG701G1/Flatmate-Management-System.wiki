@@ -14,6 +14,9 @@
 * Left panel containing current payments is scrollable
 
 [Chores](https://imgur.com/ogP5nVE)
+
+*Initial Lo-Fi Design*
+
 ![Chores](https://i.imgur.com/ogP5nVE.png)
 * Chores screen for adding new chores and seeing overview of the whole flats chores
 * Would update weekly (further implementation)
@@ -21,3 +24,17 @@
 * Can click on chore to get longer description, red button (placeholder) to edit the chore, green box (placeholder) to mark the chore as complete
 * Add chore button at the bottom creates popup to add a chore
 
+*Updated Lo-Fi Draft Design*
+
+![Chores](https://i.imgur.com/xNHVv3t.png)
+* Chores component has been reimagined and redesigned to form a calendar view rather than a table with tabs
+* This was done because of payments being unintuitive and difficult to see in a tab view
+* Calendar view is represented as a table
+    * Rows are chores
+    * Columns are the days of the week
+    * The person assigned to the corresponding chore is the assignee
+* As days pass, the corresponding column will be greyed out
+* Late chores will highlight red if the day has passed and it has not been marked complete
+* To mark complete, simply click on the cell/name of assignee, which will turn the cell to green
+* Add a new chore in the top left corner
+* Future implementations: navigate week by week
