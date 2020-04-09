@@ -180,13 +180,13 @@ _example request URL:_ https://localhost:5001/api/User/register
 }
 ```
 
-## /api/User/getUserID
+## 7. /api/User/getCurrentUserID
 Method: **GET**
 
 Description: This method is used to get the user id that is associated with a user that is currently logged in
 
 ### Response
-_example request URL_: https://localhost:5001/api/User/getUserID
+_example request URL_: https://localhost:5001/api/User/getCurrentUserID
 
 `STATUS CODE: 200`
 ```
@@ -198,3 +198,18 @@ _example request URL_: https://localhost:5001/api/User/getUserID
 
 `STATUS CODE: 401 UNAUTHORIZED ` No user is currently logged in
 
+## 8. /api/User/getUserIdsByUsername
+Method: **GET**
+
+Description: This method is used to get the users ids based on the usernames. The API expects a JSON object with usernames as keys. Returns a JSON object with usernames and their ids as key/value pairs. If a username was not found, it is assigned a value of "0".
+
+### Response
+_example request URL_: https://localhost:5001/api/User/getUsersIds
+
+`STATUS CODE: 200`
+```
+{
+    "TestUser1": "998",
+    "Non-existing User": "0"
+  },
+```
