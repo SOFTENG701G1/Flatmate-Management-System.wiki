@@ -26,7 +26,7 @@ Once the JWT token is obtained, click the authorise button
 
 ![image](https://user-images.githubusercontent.com/42757966/76845459-cb6b8280-68a3-11ea-9dfa-d405c381da8a.png)
 
-And then enter Bearer <JWTToken> (e.g. `Bearer eyJhbGciOiJIUzI1NiI...`)
+And then enter "Bearer <JWTToken>" (e.g. `Bearer eyJhbGciOiJIUzI1NiI...`)
 
 ![image](https://user-images.githubusercontent.com/42757966/76845515-dc1bf880-68a3-11ea-8793-885392e3d6d0.png)
 
