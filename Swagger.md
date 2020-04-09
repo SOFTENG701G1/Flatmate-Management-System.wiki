@@ -28,7 +28,7 @@ Once the JWT token is obtained, click the authorise button
 
 And then enter "Bearer <JWTToken>" (e.g. `Bearer eyJhbGciOiJIUzI1NiI...`)
 
-![image](i.imgur.com/ZuiIPxH)
+![image](https://i.imgur.com/ZuiIPxH)
 
 Now all endpoints should be accessible 
 
