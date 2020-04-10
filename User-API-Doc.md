@@ -213,3 +213,60 @@ _example request URL_: https://localhost:5001/api/User/getUsersIds
     "Non-existing User": "0"
   },
 ```
+## 9. /api/User/getUserInfo
+Method: **GET**
+
+Description: Gets the information of the currently logged in user
+
+
+### Response
+
+_example request URL_: https://localhost:5001/api/User/getUserInfo
+
+
+`STATUS CODE: 200`
+
+```
+{
+    "id": "string",
+    "userName": "string",
+    "firstName": "string",
+    "lastName": "string",
+    "dateOfBirth": "2020-03-16T04:25:50.783Z",
+    "phoneNumber": "0",
+    "email": "string",
+    "medicalInformation": "string",
+    "bankAccount": "string"
+}
+```
+`STATUS CODE: 401 UNAUTHORIZED`  No user is currently logged in
+
+## 10. /api/User/editUserInfo
+Method: **POST**
+
+Description: Updates the account details of the currently logged in user
+
+Body Input
+| Parameters    |Format        |       
+| ------------- |------------- |
+| info          |EditUserDTO Object|
+
+_Request Body example_
+```
+{
+    "firstName": "string",
+    "lastName": "string",
+    "dateOfBirth": "2020-03-16T04:25:50.783Z",
+    "phoneNumber": "0",
+    "email": "string",
+    "medicalInformation": "string",
+    "bankAccount": "string"
+}
+```
+### Response
+
+_example request URL_: https://localhost:5001/api/User/editUserInfo
+
+
+`STATUS CODE: 200` Success
+`STATUS CODE: 400` Failed
