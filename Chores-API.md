@@ -2,7 +2,7 @@
 1. Call the user Login endpoint
 2. retrieve the token from the response of the login
 3. add ` "Bearer <jwt token>" ` to the Authorisation Header field
-4. Send the Payment API request
+4. Send the Chores API request
 
 ## Chore DTO:
 | Parameters    |Format        |       
