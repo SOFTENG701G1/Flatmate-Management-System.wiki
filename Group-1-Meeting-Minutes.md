@@ -1,4 +1,6 @@
 ## Team
+* [27/03/2020] Kick off meeting
+* [27/04/2020] Wrap up meeting 
 
 ## Chores
 
