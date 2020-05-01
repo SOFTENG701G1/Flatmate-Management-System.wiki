@@ -19,4 +19,4 @@ UX:
 Outcome:
 * Daria to create an API call for getting UserIDs
 * Devashish and Thomas to work on using that call to create a new payment
-* Michelle to restyle
+* Michelle to change the contributors input method
