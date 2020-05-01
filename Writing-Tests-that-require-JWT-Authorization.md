@@ -1,19 +1,31 @@
 # Test Setup
 
-To get around JWT Authorization, and imitate already being logged in for when running tests, you need to set up a new HttpContext object for the Controller that is being tested, and create a new identity for that HttpContext, containing the username of the user you are pretending to be logged in as.
+To get around JWT Authorization, and imitate already being logged in for when running tests, you need to set up a new `HttpContext` object for the Controller that is being tested and create a new identity for that `HttpContext`. There is now a `HttpContextHelper` class simplify this process.
 
-The code would look like the following:
+The setup for this is as follows (**this block needs to be placed in the [Setup] method of your test suite**):
 
-```
-DefaultHttpContext httpContext = new DefaultHttpContext();
-ClaimsIdentity objClaim = new ClaimsIdentity(new List<Claim> { new Claim(ClaimTypes.NameIdentifier, "InsertIdHere") });
+```C#
+_context = _dbSetUpHelper.GetContext();
+_httpContextHelper = new HttpContextHelper();
+
+var httpContext = _httpContextHelper.GetHttpContext();
+var objClaim = _httpContextHelper.GetClaimsIdentity();
+
+_flatController = new FlatController(_context)
+{
+    ControllerContext = new ControllerContext
+    {
+        HttpContext = httpContext
+    }
+};
+
 httpContext.User = new ClaimsPrincipal(objClaim);
-
-_flatController = new FlatController(_context);
-_flatController.ControllerContext = new ControllerContext();
-_flatController.ControllerContext.HttpContext = httpContext;
 ```
 
-Where _flatController is our Controller object that we are testing the methods of, and "InserIdHere" is to be replaced with the ID of the user we are pretending to be logged in as. You will need your controller to be a field, in order for the other tests to be able to access it. From there, in each of your tests you can call your controller field, and use it to call the different methods in the controller as normal.
+Then, the user can be set for tests as follows (example for user with id of 999):
+```C#
+ClaimsIdentity objClaim = new ClaimsIdentity(new List<Claim> { new Claim(ClaimTypes.NameIdentifier, "999") });
+_flatController.HttpContext.User = new ClaimsPrincipal(objClaim);
+```
 
-**This block needs to be placed in the [Setup] method of your test suite**
+From there, in each of your tests you can call your controller field, and use it to call the different methods in the controller as normal.
