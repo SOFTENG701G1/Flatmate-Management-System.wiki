@@ -23,12 +23,13 @@
     * [MVP](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/MVP)
     * [Labels](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Labels)
     * [SMTP Setup](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/SMTP-Server-Account-and-Usage)
-* Meeting Minutes
-    * [Assignment 2 Group 1 meetings](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-1-Meeting-Minutes)
-    * [Past Meetings (group 4)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes)
 * [Contributing Guidelines and Etiquitte](https://github.com/SOFTENG701G1/Flatmate-Management-System/blob/master/CONTRIBUTING.md)
 * [Labels](https://github.com/SOFTENG701G1/Flatmate-Management-System/wiki/Labels)
 * [License](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/License)
-* Contributions
-    * [Group 4 Contributions (assignment 1)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-4-Contributions)
-    * [Group 1 Contributions (assignment 2)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-1-Contributions)
+* Admin
+    * [Group 1 Meeting Minutes](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-1-Meeting-Minutes)
+    * [Group 1 Contributions](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-1-Contributions)
+    * [Past Meetings (group 4)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes)
+    * [Past Contributions (group 4)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-4-Contributions)
+
+    
