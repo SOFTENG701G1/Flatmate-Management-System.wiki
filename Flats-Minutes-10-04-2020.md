@@ -12,3 +12,4 @@
 
 
 * Everyone assigned an initial issue to work on. Curtis will start working new profile page and once other issues are completed people will jump in and help out.
+* Will likely need more issues for profile page once we have a better idea of the work needed.
