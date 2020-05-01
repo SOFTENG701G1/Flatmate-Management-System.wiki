@@ -1,5 +1,3 @@
-* Project we have is this one (Flatmate Management System)
-
 Existing project
 * Will take a bit of time to explore around the code and figure out how it works
 * Front-end is in React very similar to Split
