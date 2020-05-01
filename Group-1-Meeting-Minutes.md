@@ -13,5 +13,6 @@
 * [06/04/2020](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Chores-Minutes-06-04-2020)
 
 ## Flats
+* [10/04/2020](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Flats-Minutes-10-04-2020)
 
 ## Payments
