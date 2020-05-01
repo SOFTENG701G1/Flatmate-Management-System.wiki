@@ -26,5 +26,6 @@
     * [Past Meetings](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes)
 * [Contributing Guidelines and Etiquitte](https://github.com/SOFTENG701G1/Flatmate-Management-System/blob/master/CONTRIBUTING.md)
 * [Labels](https://github.com/SOFTENG701G1/Flatmate-Management-System/wiki/Labels)
-* [Contributions](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Contributions)
+* [Group 4 Contributions (assign 1)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-4-Contributions)
+* [Group 1 Contributions (assign 2)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Contributions)
 * [License](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/License)
