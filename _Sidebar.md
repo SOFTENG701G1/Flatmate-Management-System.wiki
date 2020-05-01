@@ -25,7 +25,7 @@
 * [Labels](https://github.com/SOFTENG701G1/Flatmate-Management-System/wiki/Labels)
 * [License](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/License)
 * Admin
-    * [Group 1 meetings](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-1-Meeting-Minutes)
+    * [Group 1 Meetings](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-1-Meeting-Minutes)
     * [Group 1 Contributions](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-1-Contributions)
     * [Past Meetings (group 4)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes)
     * [Past Contributions (group 4)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-4-Contributions)
