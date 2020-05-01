@@ -1,6 +1,6 @@
 ## Team
-* [27/03/2020] Kick off meeting
-* [27/04/2020] Wrap up meeting 
+* [27/03/2020 - Kick off meeting](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Kick-Off-Minutes-27-03-2020)
+* [27/04/2020 - Wrap up meeting ](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Wrap-Up-Minutes-27-04-2020)
 
 ## Chores
 
