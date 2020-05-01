@@ -19,3 +19,4 @@
 
 ## Payments
 * [29/03/2020](https://github.com/SOFTENG701G1/Flatmate-Management-System/wiki/Payment-Minutes-29-03-2020)
+* [4/04/2020](https://github.com/SOFTENG701G1/Flatmate-Management-System/wiki/Payments-Minutes-4-04-2020)
