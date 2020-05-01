@@ -22,7 +22,7 @@
     * [Labels](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Labels)
     * [SMTP Setup](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/SMTP-Server-Account-and-Usage)
 * Meeting Minutes
-    * [Assignment 2 Group 1 meetings]https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Minutes)
+    * [Assignment 2 Group 1 meetings](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Group-1-Meeting-Minutes)
     * [Past Meetings (group 4)](https://github.com/SE701ProjectGroup4/Flatmate-Management-System/wiki/Meeting-Agenda-and-Minutes)
 * [Contributing Guidelines and Etiquitte](https://github.com/SOFTENG701G1/Flatmate-Management-System/blob/master/CONTRIBUTING.md)
 * [Labels](https://github.com/SOFTENG701G1/Flatmate-Management-System/wiki/Labels)
