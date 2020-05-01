@@ -1,5 +1,5 @@
 Agenda:
-* Figure out why API calls done via Swagger result in 'Unathorised'
+* Figure out why API calls done via Swagger result in 'Unauthorised'
 * Split the work
 
 Payments: 
